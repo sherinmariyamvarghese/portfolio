@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do App</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f7fc;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            min-height:100vh;
+        }
+
+        .container{
+            width:400px;
+            background:white;
+            padding:25px;
+            border-radius:15px;
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+
+        h1{
+            color:#333;
+            margin-bottom:20px;
+        }
+
+        .input-area{
+            display:flex;
+            gap:10px;
+            margin-bottom:20px;
+        }
+
+        input{
+            flex:1;
+            padding:10px;
+            border:2px solid #ddd;
+            border-radius:8px;
+            outline:none;
+        }
+
+        input:focus{
+            border-color:#4CAF50;
+        }
+
+        #addBtn{
+            background:#4CAF50;
+            color:white;
+            border:none;
+            padding:10px 15px;
+            border-radius:8px;
+            cursor:pointer;
+        }
+
+        #addBtn:hover{
+            background:#45a049;
+        }
+
+        ul{
+            list-style:none;
+        }
+
+        li{
+            background:#f8f9fa;
+            margin:10px 0;
+            padding:10px;
+            border-radius:8px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            cursor:pointer;
+        }
+
+        .done{
+            text-decoration:line-through;
+            color:gray;
+            background:#e8e8e8;
+        }
+
+        li button{
+            background:#ff4d4d;
+            color:white;
+            border:none;
+            padding:5px 10px;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        li button:hover{
+            background:#e60000;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>📝 My To-Do List</h1>
+
+    <div class="input-area">
+        <input id="taskInput" type="text" placeholder="Enter a task">
+        <button id="addBtn">Add</button>
+    </div>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
